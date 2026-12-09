@@ -35,45 +35,6 @@ The analytical framework integrates:
 
 The study evaluates behavioural and neuroanatomical differences associated with current illness and recovery status, including characteristics that may persist following clinical recovery.
 
-## Analytical Framework
-
-```mermaid
-flowchart TD
-    A[Clinical and neuroimaging data] --> B[Clinical groups]
-    A --> C[Behavioural phenotyping]
-    A --> D[Structural neuroimaging]
-
-    B --> E[AN and recAN comparisons]
-    B --> F[BN and recBN comparisons]
-
-    C --> G[Personality traits]
-    C --> H[Eating behaviours and mental health]
-    C --> I[Psychiatric comorbidity]
-    C --> J[Substance use]
-    C --> K[Well-being and functioning]
-
-    D --> L[Cortical thickness]
-    D --> M[Subcortical volumes]
-
-    E --> N[Group-level behavioural comparisons]
-    F --> N
-    C --> N
-
-    C --> O[Sparse canonical correlation analysis]
-    L --> O
-    M --> O
-
-    O --> P[Recovery-related model]
-    O --> Q[Persistence-related model]
-
-    P --> R[Cross-validation and permutation testing]
-    Q --> R
-
-    R --> S[Sensitivity analyses]
-    S --> T[BMI adjustment]
-    S --> U[Global cortical thickness adjustment]
-```
-
 ## Repository Contents
 
 ### 1. Behavioural and Clinical Phenotyping
